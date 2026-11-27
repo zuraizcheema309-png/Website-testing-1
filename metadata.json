@@ -1,0 +1,6 @@
+{
+  "name": "Jaycen Hardware",
+  "description": "Precision tools and pro-grade contractor hardware on seasonal sale. Inspect tools in smooth 3D scroll and call the owner directly to reserve your order—no online payment required.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
